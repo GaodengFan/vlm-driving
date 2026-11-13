@@ -1,0 +1,33 @@
+# Local credentials and editor state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+
+# Generated caches and dependencies
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Keep experiment artifacts, model assets, and raw media out of this public showcase.
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.log
+cache/
+outputs/
+results/
+videos/
+manifests/

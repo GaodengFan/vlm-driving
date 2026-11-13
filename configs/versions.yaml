@@ -1,0 +1,62 @@
+bootstrap:
+  micromamba:
+    version: 2.8.1-1
+    package: micromamba-2.8.1-1.tar.bz2
+    download: https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/conda-forge/linux-64/micromamba-2.8.1-1.tar.bz2
+    sha256: 8528263837623551a44464a372e5bd6b0b856479a83d2a77490a19dd98da3b06
+
+sources:
+  bench2drive_vl:
+    repository: https://github.com/Thinklab-SJTU/Bench2Drive-VL.git
+    commit: 653f9a3b6942c511c3024510bd6b61c33a08090b
+  bench2drive:
+    repository: https://github.com/Thinklab-SJTU/Bench2Drive.git
+    commit: 2645714eb1f3a100217928dd113093cae0779f36
+    protocol: V0.0.3
+  llama_factory:
+    repository: https://github.com/hiyouga/LLaMA-Factory.git
+    tag: v0.9.5
+    commit: 7af909522a951e3ad9f022ea6f88b6755257eaa5
+
+datasets:
+  bench2drive_mini:
+    repository: rethinklab/Bench2Drive
+    revision: ce56cfbc26edf7796586e26fd44644f0ac2f6bcc
+    archives: 10
+    bytes: 2812733742
+  bench2drive_vl_mini_vqa:
+    repository: Telkwevr/Bench2Drive-VL-base
+    revision: 02f8d3b0f7e16eddc0258b24b962548ee7233e66
+    json_files: 462
+    bytes: 33559180
+
+models:
+  qwen2_5_vl_3b_instruct:
+    repository: Qwen/Qwen2.5-VL-3B-Instruct
+    revision: 66285546d2b821cf421d4f5eb2576359d3770cd3
+    bytes: 7520919614
+
+runtime:
+  carla: 0.9.15
+  carla_archive:
+    url: https://carla-releases.s3.us-east-005.backblazeb2.com/Linux/CARLA_0.9.15.tar.gz
+    bytes: 8386636048
+    sha256: 7b2f432ce74b251593f95dcc8dee6d99ad9625c2a71a2d6d48f24d879de19ef7
+  additional_maps_archive:
+    url: https://carla-releases.s3.us-east-005.backblazeb2.com/Linux/AdditionalMaps_0.9.15.tar.gz
+    bytes: 7375946087
+    sha256: 49db78d14fef1f403f69fe1a13f1f1802f2111a6d98161826b2ae0d6dd96bba8
+  vlm_python: "3.11"
+  train_python: "3.11"
+  carla_python: "3.7"
+
+gpu:
+  driver_observed: 580.105.08
+  cuda_toolkit: 12.8.93
+  pytorch: 2.7.1+cu128
+  torchvision: 0.22.1+cu128
+  torchaudio: 2.7.1+cu128
+  transformers: 4.56.2
+  accelerate: 1.11.0
+  qwen_vl_utils: 0.0.8
+  carla_agent_torch: 1.13.1+cpu

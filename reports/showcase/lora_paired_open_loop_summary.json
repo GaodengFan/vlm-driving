@@ -1,0 +1,84 @@
+{
+  "title": "Qwen2.5-VL LoRA paired open-loop summary",
+  "evidence_cutoff": "2026-09-14",
+  "scope": "One frozen, test-blind paired open-loop evaluation of Q50 direction/speed predictions. This is not a closed-loop driving result.",
+  "formal_training": {
+    "selected_checkpoint_step": 3961,
+    "optimizer_steps_completed": 3961,
+    "optimizer_steps_planned": 3961,
+    "finite_loss_rows": 3961,
+    "oom_count": 0,
+    "non_finite_loss_count": 0,
+    "traceback_count": 0,
+    "peak_gpu_memory_mib": 11275,
+    "gpu_memory_total_mib": 32607,
+    "peak_gpu_memory_fraction": 0.345785
+  },
+  "validation_selection": {
+    "sample_count_per_checkpoint": 1601,
+    "strict_validity_rate": 1.0,
+    "error_count_per_checkpoint": 0,
+    "timeout_count_per_checkpoint": 0,
+    "checkpoints": [
+      {
+        "step": 991,
+        "q50_macro_f1": 0.5906200816,
+        "joint_exact": 0.6783260462
+      },
+      {
+        "step": 1981,
+        "q50_macro_f1": 0.6590430882,
+        "joint_exact": 0.6633354154
+      },
+      {
+        "step": 2971,
+        "q50_macro_f1": 0.6754785797,
+        "joint_exact": 0.6770768270
+      },
+      {
+        "step": 3961,
+        "q50_macro_f1": 0.6785938649,
+        "joint_exact": 0.6808244847,
+        "selected": true
+      }
+    ]
+  },
+  "paired_open_loop_test": {
+    "sample_pair_count": 1509,
+    "strict_validity_rate": 1.0,
+    "b0": {
+      "strict_valid_sample_count": 1509,
+      "error_count": 0,
+      "timeout_count": 0,
+      "fallback_count": 0,
+      "q50_macro_f1": 0.2898367733,
+      "joint_exact": 0.267064281
+    },
+    "lora_step_3961": {
+      "strict_valid_sample_count": 1509,
+      "error_count": 0,
+      "timeout_count": 0,
+      "fallback_count": 0,
+      "q50_macro_f1": 0.7279797216,
+      "joint_exact": 0.6653412856
+    },
+    "delta": {
+      "q50_macro_f1": 0.4381429483,
+      "q50_macro_f1_percentage_points": 43.81429483,
+      "joint_exact": 0.3982770046,
+      "joint_exact_percentage_points": 39.82770046
+    }
+  },
+  "claim_boundary": {
+    "closed_loop_evaluation_included": false,
+    "closed_loop_evaluation_status": "NOT_STARTED",
+    "permitted_claim": "Under the frozen Q50 protocol, LoRA step 3961 improved paired open-loop action-prediction metrics relative to B0.",
+    "prohibited_claims": [
+      "Driving Score improvement",
+      "Route Completion improvement",
+      "route pass-rate improvement",
+      "safety or real-world driving capability",
+      "benchmark or SOTA conclusion"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title description">
+  <title id="title">LoRA paired open-loop action prediction results</title>
+  <desc id="description">A comparison of B0 Qwen and LoRA action-prediction quality on 1509 paired test inputs. Macro-F1 rises from 28.98 percent to 72.80 percent and joint exact rises from 26.71 percent to 66.53 percent.</desc>
+  <style>
+    .title { fill: #172221; font: 700 34px Arial, sans-serif; }
+    .subtitle { fill: #52615f; font: 400 18px Arial, sans-serif; }
+    .eyebrow { fill: #0f766e; font: 700 15px Arial, sans-serif; letter-spacing: 1px; }
+    .metric { fill: #172221; font: 700 20px Arial, sans-serif; }
+    .label { fill: #52615f; font: 400 16px Arial, sans-serif; }
+    .value { fill: #172221; font: 700 17px Arial, sans-serif; }
+    .delta { fill: #c2410c; font: 700 20px Arial, sans-serif; }
+    .card-value { fill: #172221; font: 700 31px Arial, sans-serif; }
+    .card-label { fill: #52615f; font: 400 15px Arial, sans-serif; }
+    .footnote { fill: #6c7a78; font: 400 14px Arial, sans-serif; }
+  </style>
+  <rect width="1200" height="680" fill="#f5f7f5"/>
+  <rect x="40" y="36" width="1120" height="608" rx="6" fill="#ffffff" stroke="#d8e0dd" stroke-width="2"/>
+
+  <text x="80" y="86" class="eyebrow">QWEN2.5-VL DRIVING-ACTION LORA</text>
+  <text x="80" y="132" class="title">LoRA 明显改善离线动作预测</text>
+  <text x="80" y="164" class="subtitle">冻结 paired open-loop test · 1,509 个相同输入 · 输出方向与速度意图</text>
+
+  <rect x="80" y="202" width="1040" height="1" fill="#dfe6e3"/>
+
+  <text x="80" y="244" class="metric">Q50 Macro-F1</text>
+  <text x="80" y="277" class="label">未微调 Qwen</text>
+  <rect x="232" y="258" width="690" height="22" rx="4" fill="#edf1f0"/>
+  <rect x="232" y="258" width="200" height="22" rx="4" fill="#aeb9b7"/>
+  <text x="448" y="276" class="value">28.98%</text>
+  <text x="80" y="319" class="label">LoRA 微调后</text>
+  <rect x="232" y="300" width="690" height="22" rx="4" fill="#edf1f0"/>
+  <rect x="232" y="300" width="502" height="22" rx="4" fill="#0f766e"/>
+  <text x="750" y="318" class="value">72.80%</text>
+  <text x="956" y="294" class="delta">+43.81 pp</text>
+
+  <text x="80" y="380" class="metric">方向与速度同时正确</text>
+  <text x="80" y="413" class="label">未微调 Qwen</text>
+  <rect x="232" y="394" width="690" height="22" rx="4" fill="#edf1f0"/>
+  <rect x="232" y="394" width="184" height="22" rx="4" fill="#aeb9b7"/>
+  <text x="432" y="412" class="value">26.71%</text>
+  <text x="80" y="455" class="label">LoRA 微调后</text>
+  <rect x="232" y="436" width="690" height="22" rx="4" fill="#edf1f0"/>
+  <rect x="232" y="436" width="459" height="22" rx="4" fill="#0f766e"/>
+  <text x="707" y="454" class="value">66.53%</text>
+  <text x="956" y="430" class="delta">+39.83 pp</text>
+
+  <rect x="80" y="506" width="322" height="84" rx="5" fill="#eef6f4"/>
+  <text x="104" y="544" class="card-value">1,509</text>
+  <text x="104" y="570" class="card-label">冻结 paired 测试输入</text>
+
+  <rect x="438" y="506" width="322" height="84" rx="5" fill="#f6f2ed"/>
+  <text x="462" y="544" class="card-value">100%</text>
+  <text x="462" y="570" class="card-label">两侧输出均可严格解析</text>
+
+  <rect x="798" y="506" width="322" height="84" rx="5" fill="#f1f3f2"/>
+  <text x="822" y="544" class="card-value">3,961</text>
+  <text x="822" y="570" class="card-label">正式 LoRA 训练 steps</text>
+
+  <text x="80" y="622" class="footnote">当前成果是离线动作预测；LoRA 闭环评测尚未启动。</text>
+</svg>
